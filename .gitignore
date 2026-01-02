@@ -1,0 +1,35 @@
+# Build artifacts
+*.deb
+!packages/*.deb
+*.log
+build/
+*.build/
+*.buildinfo
+*.changes
+
+# Package build directories (not submodules)
+lib*/
+
+# Note: Submodule directories (ags/, hyprland/, etc.) are NOT ignored
+# They are tracked as git submodules
+
+# Temporary files
+*.tmp
+*.bak
+*~
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+install.log
+*.log
+
+# Scripts temporales
+/tmp/
+
+sandbox/
